@@ -1,0 +1,2 @@
+Certain Biomes are subject to becoming a bit more "flowery" than others.  The only vanilla Biome subject to this change is the Flower Forest.  Under default configuration, the flower forest will look like this.  
+![](https://i.imgur.com/OkeaIu4.png) 
