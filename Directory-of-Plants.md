@@ -1,11 +1,11 @@
 This is a list of all Plants added by the mod.  This list is in alphabetical order, by localized (en_US) name.
 
-1. Aechmea Amicorum
-2. African Lily
-3. Albuca Fastigiata
-4. Aloe Ballii
-5. Alonsoa Meridionalis
-6. Alpine Rock Jasmine
+1. [Aechmea Amicorum](https://github.com/Shadows-of-Fire/Plants/wiki/Aechmea-Amicorum)
+2. [African Lily](https://github.com/Shadows-of-Fire/Plants/wiki/African-Lily)
+3. [Albuca Fastigiata](https://github.com/Shadows-of-Fire/Plants/wiki/Albuca-Fastigiata)
+4. [Aloe Ballii](https://github.com/Shadows-of-Fire/Plants/wiki/Aloe-Ballii)
+5. [Alonsoa Meridionalis](https://github.com/Shadows-of-Fire/Plants/wiki/Alonsoa-Meridionalis)
+6. [Alpine Rock Jasmine](https://github.com/Shadows-of-Fire/Plants/wiki/Alpine-Rock-Jasmine)
 7. Annual Ragweed
 8. Arfaj
 9. Argocoffeopsis Lemblinii
