@@ -1,4 +1,5 @@
-This is a list of all Plants added by the mod.  This list is in alphabetical order, by localized (en_US) name.
+This is a list of all Plants added by the mod.  This list is in alphabetical order, by localized (en_US) name.  
+An album of all plants (2/12/2017) in no particular order can be found [here](https://imgur.com/a/onEcl).
 
 1. [Aechmea Amicorum](https://github.com/Shadows-of-Fire/Plants/wiki/Aechmea-Amicorum)
 2. [African Lily](https://github.com/Shadows-of-Fire/Plants/wiki/African-Lily)
