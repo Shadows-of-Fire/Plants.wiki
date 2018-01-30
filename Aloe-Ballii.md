@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/PZWAPqQ.png)
 
 The Aloe Ballii is available from worldgen, and can be found in all regions of the world.  
-It is supposed to represent the real-world counterpart of realworldvariant.  
-It's scientific name is sciname.
+Native of the south-east coast of Africa, Mozambique and Zimbabwe, this represents his scientific name.
+<br/>Group : cosmetic_1/10
+Dye : orange dye.
