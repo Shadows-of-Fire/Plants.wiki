@@ -1,0 +1,5 @@
+![](https://i.imgur.com/e4aAfIq.png)
+
+Glalapagos Flower is available from world-gen, and can be found in all regions of the world. To date, the Galapagos Island is home to almost 600 native species of plants. According to a internal name about this plant, a scientific name could be found. In-game, Galapagos Leaf is named Alternanthera F. Alternanthera flavescens, also know as Yellow joyweed matches to the shape of the Galapagos Leaf, to the plant's classification and color present on his picture. Yellow joyweed, or its variation native of the Galapagos Archipelago, is a tropical sub-shrub who grow on sand bars, thickets and coastal hammocks. Note : Most endemic plants of the Galapagos have an additional adaptation to help them survive in salty environment.
+<br/>Group : harvest_0/1
+Dye : Yield an edible leaf, "Galapagos Leaf".
