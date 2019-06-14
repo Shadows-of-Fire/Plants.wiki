@@ -109,5 +109,6 @@ An album of all plants (2/12/2017) in no particular order can be found [here](ht
 106. [Yellow Fumewort](https://github.com/Shadows-of-Fire/Plants/wiki/Yellow-Fumewort)
 107. [Yellow Rocketcress](https://github.com/Shadows-of-Fire/Plants/wiki/Yellow-Rocketcress)
 
-Additional plants (to be added into the alphabetized list above at some point)</br>
+Additional plants (to be added into the alphabetized list above at some point)
+
 108. [Gerbera Daisy](https://github.com/Shadows-of-Fire/Plants/wiki/Gerbera-Daisy)
