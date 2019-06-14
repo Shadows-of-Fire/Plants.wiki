@@ -114,4 +114,5 @@ Additional plants (to be added into the alphabetized list above at some point)
 108. [Gerbera Daisy](https://github.com/Shadows-of-Fire/Plants/wiki/Gerbera-Daisy)
 109. [Hydrangea](https://github.com/Shadows-of-Fire/Plants/wiki/Hydrangea)
 110. [Raw Cotton](https://github.com/Shadows-of-Fire/Plants/wiki/Raw_Cotton)
+111. [Star of Bethlehem](https://github.com/Shadows-of-Fire/Plants/wiki/Star_of_Bethlehem)
 
